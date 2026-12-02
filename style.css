@@ -1,0 +1,133 @@
+body {
+  font-family: "Helvetica", Arial, sans-serif;
+  background-color: #0d1117;
+  color: #c9d1d9;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.header {
+  margin: 40px 0;
+  text-align: center;
+}
+
+.header__avatar-box {
+  width: 330px;
+  height: 330px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto;
+  border: 2px solid #30363d;
+}
+
+.header__avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.13) translate(-14px, 0px);
+}
+
+.header__title {
+  margin: 25px 0 8px 0;
+  font-size: 32px;
+  line-height: 1.2;
+  color: #f0f6fc;
+}
+
+.header__subtitle {
+  color: #8b949e;
+  font-size: 16px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.links {
+  width: 340px;
+  margin-bottom: 35px;
+}
+
+.links__header {
+  font-size: 20px;
+  line-height: 1.4;
+  margin: 0 0 12px 0;
+  color: #f0f6fc;
+}
+
+.links__container {
+  background-color: #161b22;
+  list-style-type: none;
+  border: 1px solid #30363d;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px 20px 10px;
+  gap: 10px;
+  box-sizing: border-box;
+  margin: 0;
+}
+
+.links__link,
+.links__title {
+  font-size: 14px;
+  line-height: 1.4;
+  color: #8b949e;
+}
+
+.links__link {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 0 0 10px;
+  gap: 20px;
+  border-bottom: 1px solid #21262d;
+  width: 100%;
+}
+
+.links__link:last-child {
+  border-bottom: none;
+}
+
+.linsk__link,
+.linsk__link:visited {
+  text-decoration: none;
+  color: #58a6ff;
+}
+
+.linsk__link:hover {
+  text-decoration: underline;
+}
+
+.links__title {
+  margin: 0;
+  min-width: 100px;
+}
+
+footer {
+  margin: 0 0 40px 0;
+}
+
+.button-link {
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  width: 340px;
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #58a6ff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.button-link:hover {
+  background-color: #1f6feb;
+  border-color: #1f6feb;
+  color: #ffffff;
+}
